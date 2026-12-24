@@ -91,6 +91,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sadwi18/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0049-group-anagrams](https://github.com/sadwi18/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/sadwi18/leetcode-solutions/tree/master/0066-plus-one) |
+| [0118-pascals-triangle](https://github.com/sadwi18/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sadwi18/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/sadwi18/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/sadwi18/leetcode-solutions/tree/master/0229-majority-element-ii) |
@@ -340,6 +341,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 ## Dynamic Programming
 |  |
 | ------- |
+| [0118-pascals-triangle](https://github.com/sadwi18/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/sadwi18/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
