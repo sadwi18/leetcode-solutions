@@ -91,6 +91,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 | [0031-next-permutation](https://github.com/sadwi18/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sadwi18/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0046-permutations](https://github.com/sadwi18/leetcode-solutions/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/sadwi18/leetcode-solutions/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/sadwi18/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/sadwi18/leetcode-solutions/tree/master/0066-plus-one) |
 | [0118-pascals-triangle](https://github.com/sadwi18/leetcode-solutions/tree/master/0118-pascals-triangle) |
@@ -149,6 +150,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sadwi18/leetcode-solutions/tree/master/0015-3sum) |
+| [0047-permutations-ii](https://github.com/sadwi18/leetcode-solutions/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/sadwi18/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0229-majority-element-ii](https://github.com/sadwi18/leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sadwi18/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -371,4 +373,5 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 |  |
 | ------- |
 | [0046-permutations](https://github.com/sadwi18/leetcode-solutions/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/sadwi18/leetcode-solutions/tree/master/0047-permutations-ii) |
 <!---LeetCode Topics End-->
