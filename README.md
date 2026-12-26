@@ -177,6 +177,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 | [0009-palindrome-number](https://github.com/sadwi18/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/sadwi18/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/sadwi18/leetcode-solutions/tree/master/0050-powx-n) |
+| [0060-permutation-sequence](https://github.com/sadwi18/leetcode-solutions/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/sadwi18/leetcode-solutions/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sadwi18/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sadwi18/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -317,6 +318,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/sadwi18/leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/sadwi18/leetcode-solutions/tree/master/0050-powx-n) |
+| [0060-permutation-sequence](https://github.com/sadwi18/leetcode-solutions/tree/master/0060-permutation-sequence) |
 | [0203-remove-linked-list-elements](https://github.com/sadwi18/leetcode-solutions/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/sadwi18/leetcode-solutions/tree/master/0206-reverse-linked-list) |
 ## Floyd's Cycle Finding Algorithm
