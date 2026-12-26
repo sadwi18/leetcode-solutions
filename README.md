@@ -90,6 +90,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 | [0027-remove-element](https://github.com/sadwi18/leetcode-solutions/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/sadwi18/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sadwi18/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0046-permutations](https://github.com/sadwi18/leetcode-solutions/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/sadwi18/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/sadwi18/leetcode-solutions/tree/master/0066-plus-one) |
 | [0118-pascals-triangle](https://github.com/sadwi18/leetcode-solutions/tree/master/0118-pascals-triangle) |
@@ -366,4 +367,8 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 |  |
 | ------- |
 | [2965-find-missing-and-repeated-values](https://github.com/sadwi18/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/sadwi18/leetcode-solutions/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
