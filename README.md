@@ -98,6 +98,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 | [0119-pascals-triangle-ii](https://github.com/sadwi18/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sadwi18/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/sadwi18/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
+| [0204-count-primes](https://github.com/sadwi18/leetcode-solutions/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/sadwi18/leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0303-range-sum-query-immutable](https://github.com/sadwi18/leetcode-solutions/tree/master/0303-range-sum-query-immutable) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sadwi18/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -183,6 +184,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 | [0060-permutation-sequence](https://github.com/sadwi18/leetcode-solutions/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/sadwi18/leetcode-solutions/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sadwi18/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0204-count-primes](https://github.com/sadwi18/leetcode-solutions/tree/master/0204-count-primes) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sadwi18/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/sadwi18/leetcode-solutions/tree/master/0728-self-dividing-numbers) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sadwi18/leetcode-solutions/tree/master/1015-smallest-integer-divisible-by-k) |
@@ -315,6 +317,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/sadwi18/leetcode-solutions/tree/master/0204-count-primes) |
 | [2367-number-of-arithmetic-triplets](https://github.com/sadwi18/leetcode-solutions/tree/master/2367-number-of-arithmetic-triplets) |
 ## Recursion
 |  |
@@ -374,4 +377,20 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 | ------- |
 | [0046-permutations](https://github.com/sadwi18/leetcode-solutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/sadwi18/leetcode-solutions/tree/master/0047-permutations-ii) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sadwi18/leetcode-solutions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sadwi18/leetcode-solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sadwi18/leetcode-solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sadwi18/leetcode-solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
