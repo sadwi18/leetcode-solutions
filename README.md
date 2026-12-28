@@ -73,6 +73,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 | [3498-reverse-degree-of-a-string](https://github.com/sadwi18/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sadwi18/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sadwi18/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/sadwi18/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -197,6 +198,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 | [3870-count-commas-in-range](https://github.com/sadwi18/leetcode-solutions/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sadwi18/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/sadwi18/leetcode-solutions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/sadwi18/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Database
 |  |
 | ------- |
@@ -277,6 +279,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/sadwi18/leetcode-solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/sadwi18/leetcode-solutions/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/sadwi18/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/sadwi18/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [4020-elevator-requests-i](https://github.com/sadwi18/leetcode-solutions/tree/master/4020-elevator-requests-i) |
 ## Linked List
 |  |
