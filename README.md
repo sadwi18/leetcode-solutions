@@ -34,6 +34,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sadwi18/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2965-find-missing-and-repeated-values](https://github.com/sadwi18/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sadwi18/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/sadwi18/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -136,6 +137,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sadwi18/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sadwi18/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sadwi18/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/sadwi18/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sadwi18/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/sadwi18/leetcode-solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/sadwi18/leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
@@ -164,6 +166,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/sadwi18/leetcode-solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sadwi18/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sadwi18/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/sadwi18/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -279,6 +282,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, Databas
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/sadwi18/leetcode-solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/sadwi18/leetcode-solutions/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/sadwi18/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/sadwi18/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/sadwi18/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [4020-elevator-requests-i](https://github.com/sadwi18/leetcode-solutions/tree/master/4020-elevator-requests-i) |
 ## Linked List
